@@ -42,6 +42,10 @@
     2
    ],
    [
+    "agentscope-ai/AgentTeams",
+    1
+   ],
+   [
     "multica-ai/multica",
     1
    ],
@@ -78,8 +82,8 @@
     1
    ]
   ],
-  "total_pr": 66,
-  "total_projects": 21
+  "total_pr": 67,
+  "total_projects": 22
  },
  "repos": {
   "LuckVd.github.io": {
@@ -91,7 +95,7 @@
   "dsh-taskflow": {
    "desc": "AI 合同式任务看板 · DeepSeek Harness Web 插件:AI 拆解/实现/举证,人工验收,打回迭代,状态留痕",
    "stars": 0,
-   "updated": "2026-10",
+   "updated": "2026-11",
    "lang": "TypeScript"
   },
   "dsh-btw": {
@@ -103,7 +107,7 @@
   "DeepVuln": {
    "desc": "AI 驱动的多层智能漏洞挖掘系统 · 情报层 + 分析层 + 扫描流水线 + Web 管理平台",
    "stars": 0,
-   "updated": "2026-09",
+   "updated": "2026-11",
    "lang": "Python"
   },
   "CSRFscanver": {
@@ -116,28 +120,28 @@
  "langs": [
   [
    "Python",
-   66.7
+   65.7
   ],
   [
    "TypeScript",
-   12.5
+   12.1
   ],
   [
    "HTML",
-   8.9
-  ],
-  [
-   "JavaScript",
-   5.5
-  ],
-  [
-   "Vue",
-   4.1
+   8.1
   ],
   [
    "Java",
-   2.3
+   5.2
+  ],
+  [
+   "JavaScript",
+   5.1
+  ],
+  [
+   "Vue",
+   3.8
   ]
  ],
- "generated_at": "2026-11-28"
+ "generated_at": "2026-11-29"
 }
