@@ -18,6 +18,10 @@
     3
    ],
    [
+    "alibaba/open-code-review",
+    3
+   ],
+   [
     "dsh 生态插件",
     3
    ],
@@ -27,10 +31,6 @@
    ],
    [
     "Armur-Ai/Pentest-Swarm-AI",
-    2
-   ],
-   [
-    "alibaba/open-code-review",
     2
    ],
    [
@@ -82,7 +82,7 @@
     1
    ]
   ],
-  "total_pr": 67,
+  "total_pr": 68,
   "total_projects": 22
  },
  "repos": {
@@ -120,19 +120,19 @@
  "langs": [
   [
    "Python",
-   65.7
+   66.0
   ],
   [
    "TypeScript",
-   12.1
+   12.0
   ],
   [
    "HTML",
-   8.1
+   8.0
   ],
   [
    "Java",
-   5.2
+   5.1
   ],
   [
    "JavaScript",
@@ -143,5 +143,5 @@
    3.8
   ]
  ],
- "generated_at": "2026-11-29"
+ "generated_at": "2026-12-01"
 }
