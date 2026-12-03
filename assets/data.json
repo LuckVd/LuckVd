@@ -42,6 +42,10 @@
     2
    ],
    [
+    "volcengine/OpenViking",
+    1
+   ],
+   [
     "agentscope-ai/AgentTeams",
     1
    ],
@@ -82,8 +86,8 @@
     1
    ]
   ],
-  "total_pr": 68,
-  "total_projects": 22
+  "total_pr": 69,
+  "total_projects": 23
  },
  "repos": {
   "LuckVd.github.io": {
@@ -143,5 +147,5 @@
    3.8
   ]
  ],
- "generated_at": "2026-12-02"
+ "generated_at": "2026-12-03"
 }
