@@ -50,6 +50,10 @@
     1
    ],
    [
+    "confident-ai/deepeval",
+    1
+   ],
+   [
     "multica-ai/multica",
     1
    ],
@@ -86,8 +90,8 @@
     1
    ]
   ],
-  "total_pr": 69,
-  "total_projects": 23
+  "total_pr": 70,
+  "total_projects": 24
  },
  "repos": {
   "LuckVd.github.io": {
@@ -147,5 +151,5 @@
    3.8
   ]
  ],
- "generated_at": "2026-12-03"
+ "generated_at": "2026-12-04"
 }
