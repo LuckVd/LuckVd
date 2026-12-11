@@ -7,11 +7,15 @@
    ],
    [
     "thedotmack/claude-mem",
-    5
+    13
    ],
    [
     "nolabs-ai/nono",
     4
+   ],
+   [
+    "zilliztech/memsearch",
+    3
    ],
    [
     "bytedance/deer-flow",
@@ -24,10 +28,6 @@
    [
     "dsh 生态插件",
     3
-   ],
-   [
-    "zilliztech/memsearch",
-    2
    ],
    [
     "Armur-Ai/Pentest-Swarm-AI",
@@ -90,7 +90,7 @@
     1
    ]
   ],
-  "total_pr": 70,
+  "total_pr": 79,
   "total_projects": 24
  },
  "repos": {
@@ -151,5 +151,5 @@
    3.8
   ]
  ],
- "generated_at": "2026-12-10"
+ "generated_at": "2026-12-11"
 }
