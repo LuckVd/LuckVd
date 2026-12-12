@@ -7,7 +7,7 @@
    ],
    [
     "thedotmack/claude-mem",
-    13
+    15
    ],
    [
     "nolabs-ai/nono",
@@ -84,14 +84,10 @@
    [
     "yezannnnn/agentGroup",
     1
-   ],
-   [
-    "alipay/xAST 基准",
-    1
    ]
   ],
-  "total_pr": 79,
-  "total_projects": 24
+  "total_pr": 80,
+  "total_projects": 23
  },
  "repos": {
   "LuckVd.github.io": {
@@ -151,5 +147,5 @@
    3.8
   ]
  ],
- "generated_at": "2026-12-11"
+ "generated_at": "2026-12-12"
 }
