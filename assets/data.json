@@ -7,7 +7,7 @@
    ],
    [
     "thedotmack/claude-mem",
-    15
+    16
    ],
    [
     "nolabs-ai/nono",
@@ -80,14 +80,10 @@
    [
     "4thfever/cultivation-world-simulator",
     1
-   ],
-   [
-    "yezannnnn/agentGroup",
-    1
    ]
   ],
   "total_pr": 80,
-  "total_projects": 23
+  "total_projects": 22
  },
  "repos": {
   "LuckVd.github.io": {
@@ -147,5 +143,5 @@
    3.8
   ]
  ],
- "generated_at": "2026-12-12"
+ "generated_at": "2026-12-13"
 }
