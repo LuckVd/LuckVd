@@ -3,11 +3,11 @@
   "rows": [
    [
     "Tencent/WeKnora",
-    32
+    33
    ],
    [
     "thedotmack/claude-mem",
-    16
+    17
    ],
    [
     "nolabs-ai/nono",
@@ -76,20 +76,16 @@
    [
     "TencentCloud/CubeSandbox",
     1
-   ],
-   [
-    "4thfever/cultivation-world-simulator",
-    1
    ]
   ],
-  "total_pr": 80,
-  "total_projects": 22
+  "total_pr": 81,
+  "total_projects": 21
  },
  "repos": {
   "LuckVd.github.io": {
    "desc": "个人博客 · Hexo",
    "stars": 0,
-   "updated": "2026-11",
+   "updated": "2026-12",
    "lang": "Stylus"
   },
   "dsh-taskflow": {
@@ -143,5 +139,5 @@
    3.8
   ]
  ],
- "generated_at": "2026-12-13"
+ "generated_at": "2026-12-14"
 }
