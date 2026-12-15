@@ -7,7 +7,7 @@
    ],
    [
     "thedotmack/claude-mem",
-    17
+    20
    ],
    [
     "nolabs-ai/nono",
@@ -78,7 +78,7 @@
     1
    ]
   ],
-  "total_pr": 81,
+  "total_pr": 84,
   "total_projects": 21
  },
  "repos": {
@@ -97,7 +97,7 @@
   "dsh-btw": {
    "desc": "DeepSeek Harness Web 插件 · BTW 侧问面板：随手弹窗追问，独立一次性会话，不污染主对话上下文",
    "stars": 2,
-   "updated": "2026-08",
+   "updated": "2026-12",
    "lang": "JavaScript"
   },
   "DeepVuln": {
@@ -139,5 +139,5 @@
    3.8
   ]
  ],
- "generated_at": "2026-12-14"
+ "generated_at": "2026-12-15"
 }
