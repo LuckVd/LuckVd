@@ -7,7 +7,7 @@
    ],
    [
     "thedotmack/claude-mem",
-    20
+    22
    ],
    [
     "nolabs-ai/nono",
@@ -78,7 +78,7 @@
     1
    ]
   ],
-  "total_pr": 84,
+  "total_pr": 86,
   "total_projects": 21
  },
  "repos": {
@@ -139,5 +139,5 @@
    3.8
   ]
  ],
- "generated_at": "2026-12-15"
+ "generated_at": "2026-12-16"
 }
