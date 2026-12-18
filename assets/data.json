@@ -3,30 +3,26 @@
   "rows": [
    [
     "Tencent/WeKnora",
-    33
+    34
    ],
    [
     "thedotmack/claude-mem",
-    26
+    28
+   ],
+   [
+    "zilliztech/memsearch",
+    4
+   ],
+   [
+    "alibaba/open-code-review",
+    4
    ],
    [
     "nolabs-ai/nono",
     4
    ],
    [
-    "zilliztech/memsearch",
-    3
-   ],
-   [
     "bytedance/deer-flow",
-    3
-   ],
-   [
-    "alibaba/open-code-review",
-    3
-   ],
-   [
-    "dsh 生态插件",
     3
    ],
    [
@@ -76,10 +72,14 @@
    [
     "TencentCloud/CubeSandbox",
     1
+   ],
+   [
+    "dsh 生态插件",
+    1
    ]
   ],
-  "total_pr": 90,
-  "total_projects": 21
+  "total_pr": 93,
+  "total_projects": 19
  },
  "repos": {
   "LuckVd.github.io": {
@@ -116,7 +116,7 @@
  "langs": [
   [
    "Python",
-   69.6
+   73.6
   ],
   [
    "TypeScript",
@@ -124,20 +124,20 @@
   ],
   [
    "Java",
-   5.4
-  ],
-  [
-   "HTML",
-   4.7
+   5.8
   ],
   [
    "Vue",
-   4.0
+   4.3
+  ],
+  [
+   "HTML",
+   2.0
   ],
   [
    "JavaScript",
-   3.6
+   1.6
   ]
  ],
- "generated_at": "2026-12-17"
+ "generated_at": "2026-12-18"
 }
